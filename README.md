@@ -12,6 +12,14 @@ flutter pub add apiclay
 
 ## Before you start
 
+You need an App ID. There are two ways to get one.
+
+**With your AI tool.** Connect the ApiClay MCP server `https://api.apiclay.com/v1/mcp` once, then ask, for example, "Build a recipe search app with ApiClay". The AI finds the APIs, creates the App ID and writes the start code. Claude Code, Cursor and Lovable connect with an ApiClay API key; ChatGPT connects with sign-in, no key. Steps: [apiclay.com/docs/apiclay-client-apps.md](https://apiclay.com/docs/apiclay-client-apps.md)
+
+For a phone app made this way, the phone check is off at the start. You can turn it on in the dashboard.
+
+**By hand in the dashboard.**
+
 1. Open [Client Apps](https://apiclay.com/dashboard/client-apps) in your ApiClay dashboard.
 2. Create a permission group with the API routes your app may call.
 3. Create an App ID for each platform your app runs on.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- README: how to get an App ID with an AI tool over the ApiClay MCP server.
+
 ## 1.0.0
 
 - First release.

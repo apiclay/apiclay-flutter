@@ -1,6 +1,6 @@
 name: apiclay
 description: ApiClay Client Apps SDK for Flutter & Dart (iOS, Android, and Web) with persistent HTTP pooling, secure storage hooks, and attestation support.
-version: 1.0.0
+version: 1.0.1
 homepage: https://apiclay.com
 repository: https://github.com/apiclay/apiclay-flutter
 environment:
